@@ -9,6 +9,45 @@ in data/trials.csv.
 
 <!-- New weekly entries are inserted directly below this line -->
 
+## Week of 2026-11-22
+
+### Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.
+- **Source / ID:** pubmed (43057277)
+- **Journal:** Lancet (London, England)
+- **Type:** trial
+- **Phase:** Not applicable
+- **Place:** The Gambia, Burkina Faso
+- **Design:** open-label, cluster-randomised, controlled trial
+- **Status:** published
+- **Published:** 2026-11-19
+- **Trial period:** 2024 to 2024
+- **Class:** vaccine
+- **Population:** residents aged 5 months and older in malaria-endemic villages
+- **N:** 54
+- **Impact:** Seasonal mass vaccination with R21/Matrix-M reduced the odds of malaria infection by 70% in The Gambia and by 25% in Burkina Faso compared with no mass vaccination.
+- **Effect:** adjusted odds ratio 0.30 (The Gambia); 0.75 (Burkina Faso) (95% CI 0.20-0.44 (The Gambia); 0.58-0.98 (Burkina Faso))
+- **Species:** P. falciparum
+- **Follow-up:** approximately 4 months (intervention May-Aug 2024 to survey Nov-Dec 2024)
+- **Link:** https://pubmed.ncbi.nlm.nih.gov/43057277/
+
+### Impact of Mass Testing, Treatment, and Tracking Interventions on the Genetic Diversity of Plasmodium falciparum in Two Endemic Ghanaian Communities.
+- **Source / ID:** pubmed (43056729)
+- **Journal:** The American journal of tropical medicine and hygiene
+- **Type:** trial
+- **Phase:** Not applicable
+- **Place:** Ghana
+- **Design:** longitudinal observational study, repeated cross-sectional sampling during intervention rounds
+- **Status:** published
+- **Published:** 2026-11-19
+- **Trial period:** 2021 to 2021
+- **Population:** asymptomatic P. falciparum-infected individuals in endemic communities
+- **N:** 566
+- **Impact:** Repeated mass testing, treatment, and tracking (MTTT) interventions significantly reduced multiplicity of infection over time, although parasite allelic diversity remained high.
+- **Effect:** Multiplicity of infection (MOI) change Obom: 1.80 to 1.10; Kofi Kwei: 1.60 to 1.30
+- **Species:** P. falciparum
+- **Follow-up:** January to September 2021 (three MTTT rounds)
+- **Link:** https://pubmed.ncbi.nlm.nih.gov/43056729/
+
 ## Week of 2026-11-15
 
 ### Antifolate resistance markers and complexity of infection in children with sickle cell anaemia receiving malaria chemoprevention in Uganda: a molecular sub-study of the CHEMCHA randomised trial
