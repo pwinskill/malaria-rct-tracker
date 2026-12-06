@@ -9,6 +9,44 @@ in data/trials.csv.
 
 <!-- New weekly entries are inserted directly below this line -->
 
+## Week of 2026-12-06
+
+### Subsidies for innovative technology adoption: Experimental evidence on malaria in Burkina Faso.
+- **Source / ID:** pubmed (43019807)
+- **Journal:** Journal of health economics
+- **Type:** trial
+- **Phase:** Not applicable
+- **Place:** Burkina Faso
+- **Design:** randomized controlled trial, three-arm subsidy experiment
+- **Status:** published
+- **Published:** 2026-10-17
+- **Class:** ITN/LLIN; spatial repellent
+- **Population:** households, including young children, in malaria-endemic rural setting
+- **N:** 3100
+- **Impact:** Subsidies strongly increased purchase and regular use of mosquito repellent ointment during the rainy season and led to a significant reduction in declared malaria occurrence during the rainy season, though no effect was detected at the end of the rainy season via blood tests.
+- **Effect:** reduction in declared malaria occurrence significant reduction (exact magnitude not reported)
+- **Species:** P. falciparum
+- **Follow-up:** approximately 8 months after end of intervention
+- **Link:** https://pubmed.ncbi.nlm.nih.gov/43019807/
+
+### Adjunctive Mechanical Ventilation or Intravenous Hypertonic Saline in Malawian Children with Cerebral Malaria and Highly Increased Brain Volume: A Randomized, Phase 3 Clinical Trial.
+- **Source / ID:** pubmed (42230477)
+- **Journal:** Neurocritical care
+- **Type:** trial
+- **Phase:** Phase 3
+- **Place:** Malawi
+- **Design:** randomized controlled trial
+- **Status:** published
+- **Published:** 2026-06-02
+- **Trial period:** 2018 to 2023
+- **Population:** children aged 6 months to 12 years with cerebral malaria and severe brain swelling (BVS 6-8)
+- **N:** 57
+- **Impact:** Neither mechanical ventilation nor hypertonic saline reduced 7-day mortality or improved neurologic outcomes compared with usual care, and hypertonic saline was associated with worse outcomes in children with baseline cerebral hyperemia.
+- **Effect:** risk difference -0.075 (ventilation vs usual care); 0.002 (HTS vs usual care) (95% CI -0.27 to 0.17 (ventilation); -0.22 to 0.28 (HTS))
+- **Species:** P. falciparum
+- **Follow-up:** to hospital discharge
+- **Link:** https://pubmed.ncbi.nlm.nih.gov/42230477/
+
 ## Week of 2026-11-22
 
 ### Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.
